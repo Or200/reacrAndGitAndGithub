@@ -1,0 +1,55 @@
+.game-container {
+  background-color: #1a2639; 
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+.instruction {
+  color: #a0aab8;
+  font-size: 0.9rem;
+  margin: 15px 0;
+}
+
+.restart-btn {
+  background: linear-gradient(to bottom, #76a04d, #4d6b31);
+  color: white;
+  border: 1px solid #3d5426;
+  padding: 10px 40px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.settings-panel {
+  display: flex;
+  gap: 20px;
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 10px 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #34495e;
+}
+
+.setting-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: #a0aab8;
+}
+
+.setting-field input {
+  width: 45px;
+  background: #1a2639;
+  border: 1px solid #76a04d;
+  color: white;
+  padding: 3px;
+  border-radius: 4px;
+  text-align: center;
+}
